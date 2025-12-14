@@ -1,6 +1,9 @@
 # namaliuy-svoyu-mriyu10b
 first project
 <!DOCTYPE html>
+# namaliuy-svoyu-mriyu10b
+first project
+<!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
